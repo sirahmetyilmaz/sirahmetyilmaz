@@ -1,6 +1,6 @@
-# Merhaba, ben Ahmet 👋
+# Ahmet Yılmaz
 
-Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bilgisayar Programcılığı okuyorum. Öğretmen olarak öğrendiğimi yazılımla ürüne dönüştürüyorum: içerik yazmaktan arayüz tasarımına, kodlamadan teste kadar bir öğrenme ürününün her aşamasında çalışıyorum.
+Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bilgisayar Programcılığı okuyorum. Tarih öğrenme platformu SosyalFaz’ın 144 dersini ve 1.000’den fazla sorusunu hazırladım, uygulamasını Next.js ve TypeScript ile geliştirdim. Kurs, sınav ve sertifika süreçleri için BaglamCore’u tasarlayıp kodladım.
 
 📍 Ankara · uzaktan çalışmaya açığım — eğitim teknolojileri, içerik geliştirme, yazılım geliştirme ve test alanlarında iş arıyorum.
 
