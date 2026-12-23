@@ -1,6 +1,6 @@
 # Ahmet Yılmaz
 
-Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bilgisayar Programcılığı okuyorum. Tarih öğrenme platformu SosyalFaz’ın 144 dersini ve 1.000’den fazla sorusunu hazırladım, uygulamasını Next.js ve TypeScript ile geliştirdim. Kurs, sınav ve sertifika süreçleri için BaglamCore’u tasarlayıp kodladım.
+Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bilgisayar Programcılığı okuyorum. Tarih ve coğrafya platformu SosyalFaz’ın 199 dersini ve 3.000’den fazla sorusunu hazırladım, uygulamasını Next.js ve TypeScript ile geliştirdim. Kurs, sınav ve sertifika süreçleri için BaglamCore’u, test sorularındaki hataları bulmak için Soru Denetçisi’ni yaptım.
 
 📍 Ankara · uzaktan çalışmaya açığım — eğitim teknolojileri, içerik geliştirme, yazılım geliştirme ve test alanlarında iş arıyorum.
 
@@ -8,14 +8,17 @@ Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bi
 
 ---
 
-### Yayındaki eğitim platformlarım
+### Yayındaki projelerim
 
 | | |
 |---|---|
-| **[SosyalFaz](https://sosyalfaz.ahmetyilmaz.me)** — LGS, YKS ve KPSS adayları için tarihi ezber yerine neden-sonuç bağıyla öğreten, mobil öncelikli öğrenme platformu. 144 ders, 1.000+ soru ve alıştırma, 1.300+ bilgi kartı, aralıklı tekrar ve gerçek sınav kurallarıyla deneme modu. | [Nasıl geliştirdim →](https://ahmetyilmaz.me/projeler/sosyalfaz/) · [Tanıtım reposu](https://github.com/sirahmetyilmaz/sosyalfaz-showcase) |
+| **[SosyalFaz](https://sosyalfaz.ahmetyilmaz.me)** — LGS, YKS ve KPSS için tarih ve coğrafya çalışma platformu. 144 tarih ve 55 coğrafya dersi, 3.000+ soru ve alıştırma, 142 haritalı atlas, aralıklı tekrar ve gerçek sınav kurallarıyla deneme modu. | [Nasıl geliştirdim →](https://ahmetyilmaz.me/projeler/sosyalfaz/) · [Tanıtım reposu](https://github.com/sirahmetyilmaz/sosyalfaz-showcase) |
 | **[BaglamCore](https://baglamcore.ahmetyilmaz.me)** — Kurs yönetimi, değerlendirme, ilerleme takibi, doğrulanabilir sertifika, destek ve raporlamayı tek çalışma alanında toplayan rol tabanlı dijital öğrenme platformu. 4 rol, 9 modül. | [Nasıl geliştirdim →](https://ahmetyilmaz.me/projeler/baglamcore/) |
+| **[Soru Denetçisi](https://soru.ahmetyilmaz.me)** — Çoktan seçmeli sorulardaki yanlış anahtarı, ikinci doğru şıkkı ve zayıf çeldiriciyi bulan araç; sınav sonrası madde analizi ve MEB kazanım tablosu da çıkarıyor. 100 soruluk ölçümde 50 hatalı sorunun 36’sını yakaladı. | [Nasıl geliştirdim →](https://ahmetyilmaz.me/projeler/soru-denetcisi/) · [Ölçüm](https://soru.ahmetyilmaz.me/olcum) |
 
-İkisini de tek başıma tasarlayıp geliştirdim; kaynak kodları şimdilik özel.
+Tasarımları ve kodları bana ait; kaynak kodları şimdilik özel.
+
+Örnek ders: [Üç Şehir, Üç İklim](https://ahmetyilmaz.me/projeler/uc-sehir-uc-iklim/) (6. sınıf için SCORM, H5P ve Moodle)
 
 ### Açık kaynak çalışmalarım
 
@@ -31,4 +34,4 @@ Sosyal Bilgiler öğretmenliği mezunuyum, İstanbul Üniversitesi AUZEF’te Bi
 
 ---
 
-<sub>🇬🇧 Social Studies teacher by training, building learning products end to end. Open to roles in edtech, learning content, software development and QA — Ankara or remote. English CV: [ahmetyilmaz.me/cv/Ahmet_Yilmaz_CV_EN.pdf](https://ahmetyilmaz.me/cv/Ahmet_Yilmaz_CV_EN.pdf)</sub>
+<sub>🇬🇧 Social Studies teacher by training, building learning products. Open to roles in edtech, learning content, software development and QA — Ankara or remote. English CV: [ahmetyilmaz.me/cv/Ahmet_Yilmaz_CV_EN.pdf](https://ahmetyilmaz.me/cv/Ahmet_Yilmaz_CV_EN.pdf)</sub>
